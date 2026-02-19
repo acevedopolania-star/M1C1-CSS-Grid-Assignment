@@ -1,0 +1,109 @@
+
+
+.gridone {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   text-align: left;
+   width: 50%;
+   background-color: rgb(245, 245, 245) ;
+}
+
+.hello  {
+    margin-left: 10px;
+}
+
+.my-fantastic-content {
+    margin-left: 10px;
+}
+
+.gridtwo p{
+    margin: 0;
+    padding: 0;
+}
+.gridtwo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-rows: max-content;
+    width: 50%;   
+}
+
+.I {
+    background-color: red;
+}
+
+.love {
+    background-color: blue;
+}
+
+.full-stack {
+    background-color: yellow;
+}
+
+.gridthree {
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    background-color: coral;
+    width: 500px;
+    height: 300px;
+
+}
+
+.image-three img {
+    width: 500px;
+    height: 225px;
+    align-items: center;
+}
+
+.gridfour   {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    background-color: green;
+    width: 500px;
+
+
+}
+
+#left-right-texts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+}
+
+.gridfive {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    background-color: mediumturquoise;
+    width: 500px;
+    padding: 5PX;
+}
+
+
+.gridfive-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+
+}
+
+.gridfive-images img{
+    width: 90%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gridsix  {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 500px;
+    background-color: lightgray;
+}
+
+.text-six p{
+  font-family: "Borel", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
